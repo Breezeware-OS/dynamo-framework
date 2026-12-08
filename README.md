@@ -4,7 +4,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="images/dark/hero.png">
-    <img src="https://github.com/user-attachments/assets/6cfed87a-0e6b-4c66-837a-0cbec415a655" alt="Dynamo — The Agentic Platform for Human-Machine Collaboration" width="100%">
+    <img src="https://github.com/user-attachments/assets/5004cb07-fe57-40da-91e0-bf4d0daf8afc" alt="Dynamo — The Agentic Platform for Human-Machine Collaboration" width="100%">
   </picture>
 </p>
 
@@ -35,12 +35,12 @@ Java teams get 29 production modules — identity, workflow, documents, office f
 <br/>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/e5899a20-b441-4b5b-85fd-3c3c0ea48c66<img width="2560" height="1248" alt="modules" src="https://github.com/user-attachments/assets/78a0f8f6-d351-48e1-b3a5-b7a919b7b64d" />
-<img width="2560" height="1248" alt="modules" src="https://github.com/user-attachments/assets/be893c23-83c2-44a3-8904-8eabd463b85d" />
-<img width="2560" height="1248" alt="modules" src="https://github.com/user-attachments/assets/8212224c-fda9-4e28-9bdb-18427f0a7362" />
-<img width="2560" height="1248" alt="modules" src="https://github.com/user-attachments/assets/f7a9cd24-2dbe-4953-9a3a-059dbe352aa9" />
-<img width="2560" height="1248" alt="modules" src="https://github.com/user-attachments/assets/e6914c18-0cfa-40a7-9869-7aa03573df43" />
-" alt="Dyna in Dynamo Workspace: a request planned across modules and waiting for approval" width="100%">
+  <img src="https://github.com/user-attachments/assets/e5899a20-b441-4b5b-85fd-3c3c0ea48c66" <img width="2560" height="880" alt="hero" src="https://github.com/user-attachments/assets/121bd08a-8ad8-4d8f-9757-4d4c71cf8b55" />
+<img width="2560" height="880" alt="hero" src="https://github.com/user-attachments/assets/9ca2516f-fe7e-46f4-9c28-7be8b2f4ee93" />
+<img width="2560" height="880" alt="hero" src="https://github.com/user-attachments/assets/a1b63aa1-2f23-452a-8fd2-bea0f6e89817" />
+<img width="2560" height="880" alt="hero" src="https://github.com/user-attachments/assets/ea346298-a8de-416f-86a6-15eaeca4366e" />
+<img width="2560" height="880" alt="hero" src="https://github.com/user-attachments/assets/38cf69d1-2006-4531-b143-adb5c2e1f28c" />
+alt="Dyna in Dynamo Workspace: a request planned across modules and waiting for approval" width="100%">
 </p>
 
 <br/>

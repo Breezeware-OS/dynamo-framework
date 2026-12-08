@@ -384,5 +384,4 @@ Issues and pull requests are welcome; please open an issue to discuss significan
 </p>
 
 <p align="center"><sub>Copyright 2026 Breezeware ❤️ · Atlanta, Georgia</sub></p>
-<img width="2560" height="880" alt="hero" src="https://github.com/user-attachments/assets/ca5f588b-4042-4967-8cfc-d657e68c0629" />
-<img width="2560" height="880" alt="hero" src="https://github.com/user-attachments/assets/982a9f8e-27dd-4817-92b3-6707db8505e2" />
+

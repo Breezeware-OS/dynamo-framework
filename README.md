@@ -35,11 +35,7 @@ Java teams get 29 production modules — identity, workflow, documents, office f
 <br/>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/e5899a20-b441-4b5b-85fd-3c3c0ea48c66" <img width="2560" height="880" alt="hero" src="https://github.com/user-attachments/assets/121bd08a-8ad8-4d8f-9757-4d4c71cf8b55" />
-<img width="2560" height="880" alt="hero" src="https://github.com/user-attachments/assets/9ca2516f-fe7e-46f4-9c28-7be8b2f4ee93" />
-<img width="2560" height="880" alt="hero" src="https://github.com/user-attachments/assets/a1b63aa1-2f23-452a-8fd2-bea0f6e89817" />
-<img width="2560" height="880" alt="hero" src="https://github.com/user-attachments/assets/ea346298-a8de-416f-86a6-15eaeca4366e" />
-<img width="2560" height="880" alt="hero" src="https://github.com/user-attachments/assets/38cf69d1-2006-4531-b143-adb5c2e1f28c" />
+  <img src="https://github.com/user-attachments/assets/e5899a20-b441-4b5b-85fd-3c3c0ea48c66"
 alt="Dyna in Dynamo Workspace: a request planned across modules and waiting for approval" width="100%">
 </p>
 
